@@ -100,3 +100,6 @@ Bây giờ hệ thống của bạn đã hoạt động hoàn hảo!
 4. Click vào 2-3 sản phẩm bất kỳ, sau đó tải lại trang chủ. Bạn sẽ thấy mục AI **"Sản phẩm dành riêng cho bạn"** xuất hiện ngay lập tức dựa trên những gì bạn vừa click! (Hoạt động trơn tru nhờ vào Neo4j và mô hình bạn vừa train).
 
 Chúc bạn thành công!
+
+
+chua clean file rac
